@@ -1,4 +1,4 @@
-package com.livraria.Livraria;
+package com.bibliotecaabc;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
